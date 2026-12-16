@@ -1,0 +1,51 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>South Indian Wedding Jewellery</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>South Indian Wedding Jewellery</h1>
+    <p>Discover the Beauty of Tradition</p>
+</header>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#wishlist">Wishlist</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Celebrate Your Tradition</h2>
+    <p>Explore beautiful traditional jewellery for your special day.</p>
+    <a href="#collections">Explore Collections</a>
+</section>
+
+<section id="collections">
+    <h2>Our Jewellery Collections</h2>
+    <div class="collection">
+        <h3>Temple Jewellery</h3>
+        <p>Traditional designs inspired by South Indian culture.</p>
+        <img src="{{ url_for('static', filename='jewellery_photos/temple_necklace.webp') }}" alt="Temple Necklace">
+</div>
+ <div class="collection">
+        <h3>Bridal Jewellery</h3>
+        <p>Beautiful jewellery for your wedding celebrations.</p>
+        <img src="{{ url_for('static', filename='jewellery_photos/bridal_necklace.jpg') }}" alt="Bridal Jewellery">
+    </div>
+     <div class="collection">
+        <h3>Gold Jewellery</h3>
+        <p>Elegant designs for every special occasion.</p>
+        <img src="{{ url_for('static', filename='jewellery_photos/gold_necklace.jpg') }}">
+    </div>
+</section>
+<footer id="contact">
+    <p>South Indian Wedding Jewellery</p>
+    <p>Contact Us</p>
+</footer>
+</body>
+</html>
